@@ -87,6 +87,10 @@
               "value": "band-teal"
             },
             {
+              "name": "Fine print",
+              "value": "fine-print"
+            },
+            {
               "name": "Flush top",
               "value": "flush-top"
             },
