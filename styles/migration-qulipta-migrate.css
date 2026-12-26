@@ -229,15 +229,6 @@ body:has(.qulipta-migrate) main > .section.band-white.text-lead p {
   line-height: 28px;
 }
 
-body:has(.qulipta-migrate) main > .section.band-white.fine-print {
-  padding: 32px 0 var(--q-space-m);
-}
-
-body:has(.qulipta-migrate) main > .section.band-white.fine-print :is(h1, h2, h3, h4, p, li) {
-  font-size: var(--q-text-fine);
-  line-height: 16px;
-}
-
 body:has(.qulipta-migrate) main > .section.band-mist {
   margin: 0;
   padding: var(--q-space-l) 0;
@@ -358,6 +349,15 @@ body:has(.qulipta-migrate) main > .section.band-art .hero {
   padding-top: 0;
 }
 
+body:has(.qulipta-migrate) main > .section.band-white.fine-print {
+  padding: 32px 0 var(--q-space-m);
+}
+
+body:has(.qulipta-migrate) main > .section.band-white.fine-print :is(h1, h2, h3, h4, p, li) {
+  font-size: var(--q-text-fine);
+  line-height: 16px;
+}
+
 body:has(.qulipta-migrate) main > .section.band-slate {
   margin: 0;
   padding: var(--q-space-l) 0 96px;
@@ -415,15 +415,15 @@ body:has(.qulipta-migrate) main > .section.band-teal .cards > ul > li {
 
 @media (width < 992px) {
   body:has(.qulipta-migrate) main h1 {
-    font-size: 42px;
+    font-size: 36px;
     font-weight: 500;
-    line-height: 42px;
+    line-height: 40px;
   }
 
   body:has(.qulipta-migrate) main h2 {
-    font-size: 32px;
+    font-size: 36px;
     font-weight: 700;
-    line-height: 38px;
+    line-height: 42px;
   }
 
   body:has(.qulipta-migrate) main h3 {
@@ -472,12 +472,6 @@ body:has(.qulipta-migrate) main > .section.band-teal .cards > ul > li {
 }
 
 @media (width < 600px) {
-  body:has(.qulipta-migrate) main h1 {
-    font-size: 28px;
-    font-weight: 600;
-    line-height: 30px;
-  }
-
   body:has(.qulipta-migrate) main h4 {
     font-size: 18px;
     line-height: 26px;
