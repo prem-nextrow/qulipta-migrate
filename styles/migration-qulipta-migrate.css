@@ -13,6 +13,7 @@ body.qulipta-migrate {
   --q-space-s: 24px;
   --q-space-cta: 45px;
   --q-space-m: 40px;
+  --q-space-gradient: 60px;
   --q-space-l: 80px;
 
   font-family: var(--q-font);
@@ -30,6 +31,7 @@ body.qulipta-migrate main h2,
 body.qulipta-migrate main h3,
 body.qulipta-migrate main h4 {
   font-family: var(--q-font);
+  color: var(--q-slate);
 }
 
 body.qulipta-migrate main h1 {
@@ -118,6 +120,10 @@ body.qulipta-migrate main > .section.band-white :is(h1, h2) {
   color: var(--q-orange);
 }
 
+body.qulipta-migrate main > .section.band-white :is(p, li, h3, h4) {
+  color: var(--q-slate);
+}
+
 body.qulipta-migrate main > .section.band-white a:any-link:not(.button) {
   color: inherit;
 }
@@ -149,7 +155,7 @@ body.qulipta-migrate main > .section.band-mist h1 {
   color: var(--q-orange);
 }
 
-body.qulipta-migrate main > .section.band-mist h2 {
+body.qulipta-migrate main > .section.band-mist :is(h2, h3, p, li) {
   color: var(--q-slate);
 }
 
@@ -167,12 +173,13 @@ body.qulipta-migrate main > .section.band-mist-teal :is(h1, h2, h3, h4, p, a:any
 
 body.qulipta-migrate main > .section.band-gradient {
   margin: 0;
-  padding: 60px 0 var(--q-space-l);
+  padding: var(--q-space-gradient) 0 var(--q-space-l);
   background-image: var(--q-gradient);
   color: var(--q-white);
+  text-align: center;
 }
 
-body.qulipta-migrate main > .section.band-gradient :is(h1, h2, h3, p) {
+body.qulipta-migrate main > .section.band-gradient :is(h1, h2, h3, p, li) {
   color: var(--q-white);
 }
 
@@ -183,9 +190,10 @@ body.qulipta-migrate main > .section.band-gradient .cards > ul > li {
   background-color: var(--q-mist);
   box-shadow: var(--q-shadow-card);
   color: var(--q-slate);
+  text-align: start;
 }
 
-body.qulipta-migrate main > .section.band-gradient .cards > ul > li :is(h3, h4, p) {
+body.qulipta-migrate main > .section.band-gradient .cards > ul > li :is(h3, h4, p, li) {
   color: var(--q-slate);
 }
 
@@ -201,7 +209,7 @@ body.qulipta-migrate main > .section.band-art {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-art :is(h1, h2, h3, p) {
+body.qulipta-migrate main > .section.band-art :is(h1, h2, h3, p, li) {
   color: var(--q-slate);
 }
 
@@ -217,6 +225,10 @@ body.qulipta-migrate main > .section.band-slate .cards > ul > li {
   border-radius: var(--q-radius-card);
   padding: 32px;
   background-color: var(--q-mist);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-slate .cards > ul > li :is(h2, h3, h4, p) {
   color: var(--q-slate);
 }
 
@@ -239,7 +251,7 @@ body.qulipta-migrate main > .section.band-slate .cards > ul > li {
   }
 
   body.qulipta-migrate main > .section.band-mist {
-    padding: 60px 0;
+    padding: var(--q-space-gradient) 0;
   }
 }
 
