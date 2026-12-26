@@ -77,6 +77,10 @@
             {
               "name": "Top only",
               "value": "top-only"
+            },
+            {
+              "name": "Qulipta migrate",
+              "value": "qulipta-migrate"
             }
           ]
         }
