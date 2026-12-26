@@ -1,0 +1,209 @@
+body.qulipta-migrate {
+  --q-font: expressway, var(--body-font-family);
+  --q-orange: #f15e22;
+  --q-teal: #107e9a;
+  --q-slate: #374550;
+  --q-mist: #f0f5f7;
+  --q-white: #fff;
+  --q-gradient: linear-gradient(#107e9a 7.5%, #374550 86.94%);
+  --q-radius-card: 30px;
+  --q-radius-pill: 25px;
+  --q-shadow-card: 0 4px 4px rgb(0 0 0 / 25%);
+  --q-space-s: 24px;
+  --q-space-m: 40px;
+  --q-space-l: 80px;
+
+  font-family: var(--q-font);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main h1,
+body.qulipta-migrate main h2,
+body.qulipta-migrate main h3,
+body.qulipta-migrate main h4 {
+  font-family: var(--q-font);
+}
+
+body.qulipta-migrate main h1 {
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 72px;
+  text-transform: uppercase;
+}
+
+body.qulipta-migrate main h2 {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 48px;
+  text-transform: uppercase;
+}
+
+body.qulipta-migrate main h3 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+body.qulipta-migrate main h4 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+body.qulipta-migrate main p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+body.qulipta-migrate main li {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+body.qulipta-migrate main a.button:any-link {
+  border-radius: var(--q-radius-pill);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+body.qulipta-migrate main a.button.primary,
+body.qulipta-migrate main a.button.accent {
+  border-color: var(--q-teal);
+  background-color: var(--q-teal);
+  color: var(--q-white);
+}
+
+body.qulipta-migrate main a.button.secondary {
+  border: 1px solid var(--q-teal);
+  background-color: var(--q-white);
+  color: var(--q-teal);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+body.qulipta-migrate main > .section.hero-photo {
+  margin: 0;
+  padding: 0;
+}
+
+body.qulipta-migrate main > .section.band-white {
+  margin: 0;
+  padding: var(--q-space-m) 0;
+  background-color: var(--q-white);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-white h1,
+body.qulipta-migrate main > .section.band-white h2 {
+  color: var(--q-orange);
+}
+
+body.qulipta-migrate main > .section.band-white.flush {
+  padding: 0;
+}
+
+body.qulipta-migrate main > .section.band-mist {
+  margin: 0;
+  padding: var(--q-space-l) 0;
+  background-color: var(--q-mist);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-mist h1 {
+  color: var(--q-orange);
+}
+
+body.qulipta-migrate main > .section.band-mist.text-teal,
+body.qulipta-migrate main > .section.band-mist.text-teal :is(h1, h2, h3, h4, a:any-link) {
+  color: var(--q-teal);
+}
+
+body.qulipta-migrate main > .section.band-gradient {
+  margin: 0;
+  padding: 60px 0 var(--q-space-l);
+  background-image: var(--q-gradient);
+  color: var(--q-white);
+}
+
+body.qulipta-migrate main > .section.band-gradient h1,
+body.qulipta-migrate main > .section.band-gradient h2,
+body.qulipta-migrate main > .section.band-gradient h3 {
+  color: var(--q-white);
+}
+
+body.qulipta-migrate main > .section.band-gradient .cards > ul > li {
+  border: 0;
+  border-radius: var(--q-radius-card);
+  padding: var(--q-space-s);
+  background-color: var(--q-mist);
+  box-shadow: var(--q-shadow-card);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-gradient .cards > ul > li :is(h3, h4) {
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-gradient .cards hr {
+  border: 0;
+  border-top: 1px solid var(--q-teal);
+  margin: 20px 0;
+}
+
+body.qulipta-migrate main > .section.band-art {
+  margin: 0;
+  padding: 0 0 var(--q-space-l);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-slate {
+  margin: 0;
+  padding: var(--q-space-l) 0;
+  background-color: var(--q-slate);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-slate .cards > ul > li {
+  border: 0;
+  border-radius: var(--q-radius-card);
+  padding: 32px;
+  background-color: var(--q-mist);
+  color: var(--q-slate);
+}
+
+@media (width < 992px) {
+  body.qulipta-migrate main h1 {
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 42px;
+  }
+
+  body.qulipta-migrate main h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 38px;
+  }
+
+  body.qulipta-migrate main h3 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+@media (width < 600px) {
+  body.qulipta-migrate main h1 {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 30px;
+  }
+
+  body.qulipta-migrate main h4 {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}
