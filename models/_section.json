@@ -47,6 +47,14 @@
               "value": "band-mist"
             },
             {
+              "name": "Band mist teal",
+              "value": "band-mist-teal"
+            },
+            {
+              "name": "Band photo",
+              "value": "band-photo"
+            },
+            {
               "name": "Band slate",
               "value": "band-slate"
             },
@@ -59,12 +67,16 @@
               "value": "flush"
             },
             {
-              "name": "Hero photo",
-              "value": "hero-photo"
+              "name": "Heading slate",
+              "value": "heading-slate"
             },
             {
-              "name": "Text teal",
-              "value": "text-teal"
+              "name": "Heading teal",
+              "value": "heading-teal"
+            },
+            {
+              "name": "Top only",
+              "value": "top-only"
             }
           ]
         }
