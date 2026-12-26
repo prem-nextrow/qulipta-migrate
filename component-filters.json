@@ -15,7 +15,17 @@
       "hero",
       "cards",
       "columns",
-      "fragment"
+      "fragment",
+      "accordion",
+      "form",
+      "poll",
+      "video"
+    ]
+  },
+  {
+    "id": "accordion",
+    "components": [
+      "accordion-item"
     ]
   },
   {
@@ -37,6 +47,18 @@
       "image",
       "button",
       "title"
+    ]
+  },
+  {
+    "id": "form",
+    "components": [
+      "form-field"
+    ]
+  },
+  {
+    "id": "poll",
+    "components": [
+      "poll-answer"
     ]
   }
 ]

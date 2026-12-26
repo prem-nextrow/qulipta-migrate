@@ -1,0 +1,70 @@
+.accordion details {
+  border-bottom: 1px solid var(--dark-color);
+}
+
+.accordion summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 8px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion summary:hover {
+  background-color: var(--light-color);
+}
+
+.accordion summary::after {
+  content: '';
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin: 0 8px;
+  border: solid;
+  border-width: 2px 2px 0 0;
+  transform: rotate(135deg);
+}
+
+.accordion details[open] > summary::after {
+  transform: rotate(-45deg);
+}
+
+.accordion .accordion-title {
+  flex: 1;
+  font-weight: 600;
+}
+
+.accordion .accordion-title > * {
+  margin: 0;
+}
+
+.accordion .accordion-title > * + * {
+  margin-top: 8px;
+  font-weight: normal;
+}
+
+.accordion .accordion-icon {
+  flex: none;
+  line-height: 0;
+}
+
+.accordion .accordion-icon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.accordion .accordion-body {
+  padding: 0 8px 16px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion summary::after {
+    transition: transform 0.2s;
+  }
+}

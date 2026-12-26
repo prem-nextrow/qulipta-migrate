@@ -1,0 +1,103 @@
+{
+  "definitions": [
+    {
+      "title": "Poll",
+      "id": "poll",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Poll",
+              "model": "poll",
+              "filter": "poll"
+            }
+          }
+        }
+      }
+    },
+    {
+      "title": "Poll Answer",
+      "id": "poll-answer",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block/item",
+            "template": {
+              "name": "Poll Answer",
+              "model": "poll-answer"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "poll",
+      "fields": [
+        {
+          "component": "richtext",
+          "valueType": "string",
+          "name": "question",
+          "label": "Question",
+          "value": ""
+        },
+        {
+          "component": "reference",
+          "valueType": "string",
+          "name": "image",
+          "label": "Decorative graphic (optional)",
+          "multi": false
+        },
+        {
+          "component": "hidden",
+          "valueType": "string",
+          "name": "imageMimeType",
+          "value": ""
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "imageAlt",
+          "label": "Graphic alt text",
+          "value": ""
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "backLabel",
+          "label": "Back to options button label",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "poll-answer",
+      "fields": [
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "option",
+          "label": "Answer option",
+          "value": ""
+        },
+        {
+          "component": "richtext",
+          "valueType": "string",
+          "name": "result",
+          "label": "Result shown for this answer",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "poll",
+      "components": [
+        "poll-answer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+.form form {
+  display: grid;
+  gap: 24px;
+  max-width: 680px;
+}
+
+.form form > button {
+  justify-self: start;
+  min-height: 44px;
+}
+
+.form .form-intro p,
+.form .form-field p {
+  margin: 0;
+}
+
+.form .form-field p + p {
+  margin-top: 8px;
+}
+
+.form .form-field > label,
+.form legend {
+  display: block;
+  margin-bottom: 4px;
+  padding: 0;
+  font-weight: 600;
+}
+
+.form fieldset {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.form input,
+.form select,
+.form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--dark-color);
+  border-radius: 4px;
+  padding: 8px 12px;
+  background-color: var(--background-color);
+  color: inherit;
+}
+
+.form textarea {
+  min-height: 132px;
+}
+
+.form input[type="checkbox"],
+.form input[type="radio"] {
+  flex: none;
+  width: 24px;
+  min-height: 24px;
+  margin: 0;
+}
+
+.form .form-choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+}
+
+.form .form-help {
+  margin-top: 4px;
+  color: var(--dark-color);
+  font-size: var(--body-font-size-s);
+}
+
+.form .form-field-checkbox:not(:has(fieldset)) {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 4px 12px;
+}
+
+.form .form-field-checkbox > label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.form .form-field-checkbox > .form-help {
+  grid-column: 2;
+}
