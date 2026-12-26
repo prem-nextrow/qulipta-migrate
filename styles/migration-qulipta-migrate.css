@@ -9,11 +9,19 @@ body.qulipta-migrate {
   --q-radius-card: 30px;
   --q-radius-pill: 25px;
   --q-shadow-card: 0 4px 4px rgb(0 0 0 / 25%);
+  --q-space-xs: 30px;
   --q-space-s: 24px;
+  --q-space-cta: 45px;
   --q-space-m: 40px;
   --q-space-l: 80px;
 
   font-family: var(--q-font);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main {
+  font-size: 16px;
+  line-height: 18px;
   color: var(--q-slate);
 }
 
@@ -62,6 +70,10 @@ body.qulipta-migrate main li {
   line-height: 18px;
 }
 
+body.qulipta-migrate main a:any-link {
+  color: var(--q-teal);
+}
+
 body.qulipta-migrate main a.button:any-link {
   border-radius: var(--q-radius-pill);
   font-weight: 700;
@@ -86,7 +98,11 @@ body.qulipta-migrate main a.button.secondary {
   text-transform: none;
 }
 
-body.qulipta-migrate main > .section.hero-photo {
+body.qulipta-migrate main .hero {
+  isolation: isolate;
+}
+
+body.qulipta-migrate main > .section.band-photo {
   margin: 0;
   padding: 0;
 }
@@ -98,13 +114,28 @@ body.qulipta-migrate main > .section.band-white {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-white h1,
-body.qulipta-migrate main > .section.band-white h2 {
+body.qulipta-migrate main > .section.band-white :is(h1, h2) {
   color: var(--q-orange);
+}
+
+body.qulipta-migrate main > .section.band-white a:any-link:not(.button) {
+  color: inherit;
 }
 
 body.qulipta-migrate main > .section.band-white.flush {
   padding: 0;
+}
+
+body.qulipta-migrate main > .section.band-white.top-only {
+  padding: var(--q-space-xs) 0 0;
+}
+
+body.qulipta-migrate main > .section.band-white.heading-teal :is(h1, h2, h3) {
+  color: var(--q-teal);
+}
+
+body.qulipta-migrate main > .section.band-white.heading-slate :is(h1, h2, h3) {
+  color: var(--q-slate);
 }
 
 body.qulipta-migrate main > .section.band-mist {
@@ -118,8 +149,19 @@ body.qulipta-migrate main > .section.band-mist h1 {
   color: var(--q-orange);
 }
 
-body.qulipta-migrate main > .section.band-mist.text-teal,
-body.qulipta-migrate main > .section.band-mist.text-teal :is(h1, h2, h3, h4, a:any-link) {
+body.qulipta-migrate main > .section.band-mist h2 {
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-mist-teal {
+  margin: 0;
+  padding: var(--q-space-cta) 0;
+  background-color: var(--q-mist);
+  color: var(--q-teal);
+  text-align: center;
+}
+
+body.qulipta-migrate main > .section.band-mist-teal :is(h1, h2, h3, h4, p, a:any-link) {
   color: var(--q-teal);
 }
 
@@ -130,9 +172,7 @@ body.qulipta-migrate main > .section.band-gradient {
   color: var(--q-white);
 }
 
-body.qulipta-migrate main > .section.band-gradient h1,
-body.qulipta-migrate main > .section.band-gradient h2,
-body.qulipta-migrate main > .section.band-gradient h3 {
+body.qulipta-migrate main > .section.band-gradient :is(h1, h2, h3, p) {
   color: var(--q-white);
 }
 
@@ -145,7 +185,7 @@ body.qulipta-migrate main > .section.band-gradient .cards > ul > li {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-gradient .cards > ul > li :is(h3, h4) {
+body.qulipta-migrate main > .section.band-gradient .cards > ul > li :is(h3, h4, p) {
   color: var(--q-slate);
 }
 
@@ -157,7 +197,11 @@ body.qulipta-migrate main > .section.band-gradient .cards hr {
 
 body.qulipta-migrate main > .section.band-art {
   margin: 0;
-  padding: 0 0 var(--q-space-l);
+  padding: 0 0 var(--q-space-m);
+  color: var(--q-slate);
+}
+
+body.qulipta-migrate main > .section.band-art :is(h1, h2, h3, p) {
   color: var(--q-slate);
 }
 
@@ -192,6 +236,10 @@ body.qulipta-migrate main > .section.band-slate .cards > ul > li {
   body.qulipta-migrate main h3 {
     font-size: 20px;
     line-height: 24px;
+  }
+
+  body.qulipta-migrate main > .section.band-mist {
+    padding: 60px 0;
   }
 }
 
