@@ -136,6 +136,38 @@
           {
             "name": "Highlight",
             "value": "highlight"
+          },
+          {
+            "name": "Band art",
+            "value": "band-art"
+          },
+          {
+            "name": "Band gradient",
+            "value": "band-gradient"
+          },
+          {
+            "name": "Band mist",
+            "value": "band-mist"
+          },
+          {
+            "name": "Band slate",
+            "value": "band-slate"
+          },
+          {
+            "name": "Band white",
+            "value": "band-white"
+          },
+          {
+            "name": "Flush",
+            "value": "flush"
+          },
+          {
+            "name": "Hero photo",
+            "value": "hero-photo"
+          },
+          {
+            "name": "Text teal",
+            "value": "text-teal"
           }
         ]
       }
