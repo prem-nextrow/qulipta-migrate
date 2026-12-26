@@ -1,6 +1,7 @@
-body.qulipta-migrate {
+body:has(.qulipta-migrate) {
   --q-font: expressway, var(--body-font-family);
   --q-orange: #f15e22;
+  --q-ember: #ea5731;
   --q-teal: #107e9a;
   --q-slate: #374550;
   --q-mist: #f0f5f7;
@@ -10,87 +11,96 @@ body.qulipta-migrate {
   --q-radius-pill: 25px;
   --q-shadow-card: 0 4px 4px rgb(0 0 0 / 25%);
   --q-space-xs: 30px;
-  --q-space-s: 24px;
+  --q-space-s: 20px;
   --q-space-cta: 45px;
   --q-space-m: 40px;
   --q-space-gradient: 60px;
   --q-space-l: 80px;
+  --q-space-tall: 160px;
 
   font-family: var(--q-font);
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main {
+body:has(.qulipta-migrate) main {
   font-size: 16px;
   line-height: 18px;
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main h1,
-body.qulipta-migrate main h2,
-body.qulipta-migrate main h3,
-body.qulipta-migrate main h4 {
+body:has(.qulipta-migrate) main h1,
+body:has(.qulipta-migrate) main h2,
+body:has(.qulipta-migrate) main h3,
+body:has(.qulipta-migrate) main h4 {
   font-family: var(--q-font);
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main h1 {
+body:has(.qulipta-migrate) main h1 {
   font-size: 60px;
   font-weight: 800;
   line-height: 72px;
   text-transform: uppercase;
 }
 
-body.qulipta-migrate main h2 {
+body:has(.qulipta-migrate) main h2 {
   font-size: 40px;
   font-weight: 800;
   line-height: 48px;
-  text-transform: uppercase;
 }
 
-body.qulipta-migrate main h3 {
+body:has(.qulipta-migrate) main h3 {
   font-size: 24px;
   font-weight: 700;
   line-height: 28px;
 }
 
-body.qulipta-migrate main h4 {
+body:has(.qulipta-migrate) main h4 {
   font-size: 20px;
   font-weight: 700;
   line-height: 28px;
 }
 
-body.qulipta-migrate main p {
+body:has(.qulipta-migrate) main p {
   font-size: 16px;
   font-weight: 400;
   line-height: 18px;
 }
 
-body.qulipta-migrate main li {
+body:has(.qulipta-migrate) main li {
   font-size: 15px;
   font-weight: 400;
   line-height: 18px;
 }
 
-body.qulipta-migrate main a:any-link {
+body:has(.qulipta-migrate) main > .section > div:first-child > :first-child,
+body:has(.qulipta-migrate) main .hero > div:first-child > div > :first-child {
+  margin-top: 0;
+}
+
+body:has(.qulipta-migrate) main > .section > div:last-child > :last-child {
+  margin-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main a:any-link {
   color: var(--q-teal);
 }
 
-body.qulipta-migrate main a.button:any-link {
+body:has(.qulipta-migrate) main a.button:any-link {
   border-radius: var(--q-radius-pill);
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
 
-body.qulipta-migrate main a.button.primary,
-body.qulipta-migrate main a.button.accent {
+body:has(.qulipta-migrate) main a.button.primary,
+body:has(.qulipta-migrate) main a.button.accent {
   border-color: var(--q-teal);
   background-color: var(--q-teal);
   color: var(--q-white);
 }
 
-body.qulipta-migrate main a.button.secondary {
+body:has(.qulipta-migrate) main a.button.secondary {
   border: 1px solid var(--q-teal);
   background-color: var(--q-white);
   color: var(--q-teal);
@@ -100,66 +110,92 @@ body.qulipta-migrate main a.button.secondary {
   text-transform: none;
 }
 
-body.qulipta-migrate main .hero {
+body:has(.qulipta-migrate) main .hero {
   isolation: isolate;
 }
 
-body.qulipta-migrate main > .section.band-photo {
+body:has(.qulipta-migrate) main > .section.band-photo {
   margin: 0;
   padding: 0;
 }
 
-body.qulipta-migrate main > .section.band-white {
+body:has(.qulipta-migrate) main > .section.band-white {
   margin: 0;
-  padding: var(--q-space-m) 0;
+  padding: var(--q-space-s) 0 var(--q-space-m);
   background-color: var(--q-white);
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-white :is(h1, h2) {
+body:has(.qulipta-migrate) main > .section.band-white :is(h1, h2) {
   color: var(--q-orange);
 }
 
-body.qulipta-migrate main > .section.band-white :is(p, li, h3, h4) {
+body:has(.qulipta-migrate) main > .section.band-white :is(p, li, h3, h4) {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-white a:any-link:not(.button) {
+body:has(.qulipta-migrate) main > .section.band-white a:any-link:not(.button) {
   color: inherit;
 }
 
-body.qulipta-migrate main > .section.band-white.flush {
+body:has(.qulipta-migrate) main > .section.band-white.flush {
   padding: 0;
 }
 
-body.qulipta-migrate main > .section.band-white.top-only {
+body:has(.qulipta-migrate) main > .section.band-white.flush-top {
+  padding: 0 0 48px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white.top-only {
   padding: var(--q-space-xs) 0 0;
 }
 
-body.qulipta-migrate main > .section.band-white.heading-teal :is(h1, h2, h3) {
+body:has(.qulipta-migrate) main > .section.band-white.roomy {
+  padding: var(--q-space-gradient) 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white.heading-teal :is(h1, h2, h3) {
   color: var(--q-teal);
 }
 
-body.qulipta-migrate main > .section.band-white.heading-slate :is(h1, h2, h3) {
+body:has(.qulipta-migrate) main > .section.band-white.heading-slate :is(h1, h2, h3) {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-mist {
+body:has(.qulipta-migrate) main > .section.band-white.heading-ember :is(h1, h2) {
+  color: var(--q-ember);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 38px;
+  text-transform: none;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white.text-lead p {
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 28px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-mist {
   margin: 0;
   padding: var(--q-space-l) 0;
   background-color: var(--q-mist);
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-mist h1 {
+body:has(.qulipta-migrate) main > .section.band-mist h1 {
   color: var(--q-orange);
 }
 
-body.qulipta-migrate main > .section.band-mist :is(h2, h3, p, li) {
+body:has(.qulipta-migrate) main > .section.band-mist :is(h2, h3, p, li) {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-mist-teal {
+body:has(.qulipta-migrate) main > .section.band-mist.tall-bottom {
+  padding-bottom: var(--q-space-tall);
+}
+
+body:has(.qulipta-migrate) main > .section.band-mist-teal {
   margin: 0;
   padding: var(--q-space-cta) 0;
   background-color: var(--q-mist);
@@ -167,60 +203,84 @@ body.qulipta-migrate main > .section.band-mist-teal {
   text-align: center;
 }
 
-body.qulipta-migrate main > .section.band-mist-teal :is(h1, h2, h3, h4, p, a:any-link) {
+body:has(.qulipta-migrate) main > .section.band-mist-teal :is(h1, h2, h3, h4, p, a:any-link) {
   color: var(--q-teal);
 }
 
-body.qulipta-migrate main > .section.band-gradient {
+body:has(.qulipta-migrate) main > .section.band-gradient {
   margin: 0;
-  padding: var(--q-space-gradient) 0 var(--q-space-l);
+  padding: var(--q-space-gradient) 0 84px;
   background-image: var(--q-gradient);
   color: var(--q-white);
   text-align: center;
 }
 
-body.qulipta-migrate main > .section.band-gradient :is(h1, h2, h3, p, li) {
+body:has(.qulipta-migrate) main > .section.band-gradient :is(h1, h2, h3, p, li) {
   color: var(--q-white);
 }
 
-body.qulipta-migrate main > .section.band-gradient .cards > ul > li {
+body:has(.qulipta-migrate) main > .section.band-gradient .hero p {
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 28px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-gradient.tight {
+  padding: 18px 0 38px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-gradient.tight h2 {
+  font-size: 28px;
+  line-height: 34px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-gradient .cards > ul > li {
   border: 0;
   border-radius: var(--q-radius-card);
-  padding: var(--q-space-s);
+  padding: 24px;
   background-color: var(--q-mist);
   box-shadow: var(--q-shadow-card);
   color: var(--q-slate);
   text-align: start;
 }
 
-body.qulipta-migrate main > .section.band-gradient .cards > ul > li :is(h3, h4, p, li) {
+body:has(.qulipta-migrate) main > .section.band-gradient .cards > ul > li :is(h3, h4, p, li) {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-gradient .cards hr {
+body:has(.qulipta-migrate) main > .section.band-gradient .cards hr {
   border: 0;
   border-top: 1px solid var(--q-teal);
   margin: 20px 0;
 }
 
-body.qulipta-migrate main > .section.band-art {
+body:has(.qulipta-migrate) main > .section.band-art {
   margin: 0;
   padding: 0 0 var(--q-space-m);
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-art :is(h1, h2, h3, p, li) {
+body:has(.qulipta-migrate) main > .section.band-art :is(h1, h2, h3, p, li) {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-slate {
+body:has(.qulipta-migrate) main > .section.band-art h1 {
+  font-size: 42px;
+  line-height: 48px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-art .hero {
+  padding-top: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-slate {
   margin: 0;
-  padding: var(--q-space-l) 0;
+  padding: var(--q-space-l) 0 96px;
   background-color: var(--q-slate);
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-slate .cards > ul > li {
+body:has(.qulipta-migrate) main > .section.band-slate .cards > ul > li {
   border: 0;
   border-radius: var(--q-radius-card);
   padding: 32px;
@@ -228,42 +288,109 @@ body.qulipta-migrate main > .section.band-slate .cards > ul > li {
   color: var(--q-slate);
 }
 
-body.qulipta-migrate main > .section.band-slate .cards > ul > li :is(h2, h3, h4, p) {
+body:has(.qulipta-migrate) main > .section.band-slate .cards > ul > li :is(h2, h3, h4, p) {
   color: var(--q-slate);
 }
 
+body:has(.qulipta-migrate) main > .section.band-slate .cards > ul > li :is(h2, h3) {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+body:has(.qulipta-migrate) main > .section.band-teal {
+  margin: 0;
+  padding: 28px 0 98px;
+  background-color: var(--q-teal);
+  color: var(--q-white);
+}
+
+body:has(.qulipta-migrate) main > .section.band-teal :is(h1, h2, h3, p, li) {
+  color: var(--q-white);
+}
+
+body:has(.qulipta-migrate) main > .section.band-teal p {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 22px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-teal .cards > ul > li {
+  border: 0;
+  border-radius: var(--q-radius-card);
+  overflow: hidden;
+  background-color: var(--q-slate);
+}
+
 @media (width < 992px) {
-  body.qulipta-migrate main h1 {
+  body:has(.qulipta-migrate) main h1 {
     font-size: 42px;
     font-weight: 500;
     line-height: 42px;
   }
 
-  body.qulipta-migrate main h2 {
-    font-size: 32px;
+  body:has(.qulipta-migrate) main h2 {
+    font-size: 36px;
     font-weight: 700;
-    line-height: 38px;
+    line-height: 42px;
   }
 
-  body.qulipta-migrate main h3 {
+  body:has(.qulipta-migrate) main h3 {
     font-size: 20px;
     line-height: 24px;
   }
 
-  body.qulipta-migrate main > .section.band-mist {
+  body:has(.qulipta-migrate) main > .section.band-mist {
     padding: var(--q-space-gradient) 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-mist.tall-bottom {
+    padding-bottom: var(--q-space-l);
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white.text-lead p,
+  body:has(.qulipta-migrate) main > .section.band-gradient .hero p {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-gradient.tight h2 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white.heading-ember :is(h1, h2) {
+    font-size: 32px;
+    line-height: 38px;
   }
 }
 
 @media (width < 600px) {
-  body.qulipta-migrate main h1 {
+  body:has(.qulipta-migrate) main h1 {
     font-size: 28px;
     font-weight: 600;
     line-height: 30px;
   }
 
-  body.qulipta-migrate main h4 {
+  body:has(.qulipta-migrate) main h4 {
     font-size: 18px;
     line-height: 26px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-art h1 {
+    font-size: 28px;
+    line-height: 30px;
+    color: var(--q-ember);
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-gradient.tight h2 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-slate .cards > ul > li :is(h2, h3) {
+    font-size: 20px;
+    line-height: 24px;
   }
 }

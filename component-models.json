@@ -180,6 +180,38 @@
           {
             "name": "Top only",
             "value": "top-only"
+          },
+          {
+            "name": "Qulipta migrate",
+            "value": "qulipta-migrate"
+          },
+          {
+            "name": "Band teal",
+            "value": "band-teal"
+          },
+          {
+            "name": "Flush top",
+            "value": "flush-top"
+          },
+          {
+            "name": "Heading ember",
+            "value": "heading-ember"
+          },
+          {
+            "name": "Roomy",
+            "value": "roomy"
+          },
+          {
+            "name": "Tall bottom",
+            "value": "tall-bottom"
+          },
+          {
+            "name": "Text lead",
+            "value": "text-lead"
+          },
+          {
+            "name": "Tight",
+            "value": "tight"
           }
         ]
       }
