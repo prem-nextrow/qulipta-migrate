@@ -142,6 +142,45 @@
     ]
   },
   {
+    "id": "accordion-item",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "icon",
+        "label": "Icon (optional)",
+        "multi": false
+      },
+      {
+        "component": "hidden",
+        "valueType": "string",
+        "name": "iconMimeType",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "iconAlt",
+        "label": "Icon alt text",
+        "value": ""
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "title",
+        "label": "Title (always shown)",
+        "value": ""
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "text",
+        "label": "Content (shown when opened)",
+        "value": ""
+      }
+    ]
+  },
+  {
     "id": "card",
     "fields": [
       {
@@ -186,6 +225,120 @@
     ]
   },
   {
+    "id": "form",
+    "fields": [
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "action",
+        "label": "Address that receives the answers",
+        "value": "",
+        "description": "Must start with https. The form cannot be sent until this is set."
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "intro",
+        "label": "Text above the fields",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "submitLabel",
+        "label": "Send button label",
+        "value": ""
+      }
+    ]
+  },
+  {
+    "id": "form-field",
+    "fields": [
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "label",
+        "label": "Label or question",
+        "value": ""
+      },
+      {
+        "component": "select",
+        "valueType": "string",
+        "name": "type",
+        "label": "Kind of field",
+        "value": "text",
+        "options": [
+          {
+            "name": "Text",
+            "value": "text"
+          },
+          {
+            "name": "Email",
+            "value": "email"
+          },
+          {
+            "name": "Phone",
+            "value": "tel"
+          },
+          {
+            "name": "Date",
+            "value": "date"
+          },
+          {
+            "name": "Long text",
+            "value": "textarea"
+          },
+          {
+            "name": "Dropdown",
+            "value": "select"
+          },
+          {
+            "name": "Choose one",
+            "value": "radio"
+          },
+          {
+            "name": "Checkbox, or choose several",
+            "value": "checkbox"
+          },
+          {
+            "name": "Words only, no input",
+            "value": "note"
+          }
+        ]
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "options",
+        "label": "Choices, one per line",
+        "value": "",
+        "description": "For a dropdown, choose one, or choose several."
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "help",
+        "label": "Help text",
+        "value": ""
+      },
+      {
+        "component": "boolean",
+        "valueType": "boolean",
+        "name": "required",
+        "label": "Must be answered",
+        "value": false
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "name",
+        "label": "Name the receiving system expects",
+        "value": "",
+        "description": "Leave empty to use the label."
+      }
+    ]
+  },
+  {
     "id": "fragment",
     "fields": [
       {
@@ -224,6 +377,113 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      }
+    ]
+  },
+  {
+    "id": "poll",
+    "fields": [
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "question",
+        "label": "Question",
+        "value": ""
+      },
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Decorative graphic (optional)",
+        "multi": false
+      },
+      {
+        "component": "hidden",
+        "valueType": "string",
+        "name": "imageMimeType",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "imageAlt",
+        "label": "Graphic alt text",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "backLabel",
+        "label": "Back to options button label",
+        "value": ""
+      }
+    ]
+  },
+  {
+    "id": "poll-answer",
+    "fields": [
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "option",
+        "label": "Answer option",
+        "value": ""
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "result",
+        "label": "Result shown for this answer",
+        "value": ""
+      }
+    ]
+  },
+  {
+    "id": "video",
+    "fields": [
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "uri",
+        "label": "Video address",
+        "value": "",
+        "description": "The player's embed address (Brightcove, for example) or an .mp4 file. It must start with https."
+      },
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "placeholder",
+        "label": "Poster image (optional)",
+        "multi": false
+      },
+      {
+        "component": "hidden",
+        "valueType": "string",
+        "name": "placeholderMimeType",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "placeholderAlt",
+        "label": "Poster image alt text",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "title",
+        "label": "Video title",
+        "value": "",
+        "description": "Read aloud by screen readers."
+      },
+      {
+        "component": "richtext",
+        "valueType": "string",
+        "name": "transcript",
+        "label": "Transcript",
+        "value": "",
+        "description": "A link to the transcript, or the transcript itself: its first line then opens the rest."
       }
     ]
   }

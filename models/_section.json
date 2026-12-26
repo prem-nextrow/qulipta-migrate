@@ -50,7 +50,11 @@
         "hero",
         "cards",
         "columns",
-        "fragment"
+        "fragment",
+        "accordion",
+        "form",
+        "poll",
+        "video"
       ]
     }
   ]
