@@ -3148,3 +3148,1977 @@ body:has(.qulipta-migrate) main > .section.band-white-accordion .hero h1 {
     padding-bottom: 40px;
   }
 }
+
+body:has(.qulipta-migrate) main > .section.band-white-columns {
+  padding: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > div {
+  display: flow-root;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper > h2 {
+  padding-inline: max(20px, calc(50% - 450px));
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper > p {
+  margin-inline: max(20px, calc(50% - 450px));
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper p > a {
+  text-decoration: underline;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper:first-child {
+  background-color: #f0f5f7;
+  padding: 18px 0 4px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper:first-child h2 {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper:first-child p > a {
+  font-weight: 300;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper > p:not(h2 ~ p) {
+  margin: 0 max(24px, calc(50% - 500px));
+  padding-top: 12px;
+  background-color: #f0f5f7;
+  border-image: linear-gradient(#f0f5f7, #f0f5f7) fill 0 / 0 / 0 100vmax;
+  font-size: 12px;
+  line-height: 14px;
+  text-align: start;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper > p:not(h2 ~ p):has(+ h2) {
+  padding-bottom: 45px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper > p:not(h2 ~ p) + h2 {
+  margin: 0;
+  padding-top: 35px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper > h2 ~ p:has(+ h2) {
+  margin-bottom: 40px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper > h2:last-child {
+  margin: 0;
+  padding-top: 30px;
+  padding-bottom: 10px;
+  color: #fff;
+  background-image: linear-gradient(90deg, #d1ab49 0, #ea5731 100%);
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper:last-child {
+  background-color: #f0f5f7;
+  padding: 30px 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper:last-child h2 {
+  margin: 0 0 16px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper:last-child > p {
+  margin: 10px max(20px, calc(50% - 435px));
+  text-align: start;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns-wrapper:not(:has(img)) {
+  background-color: #f0f5f7;
+  padding: 10px 24px 60px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div {
+  gap: 8px;
+  padding: 20px 0;
+  align-items: stretch;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div:first-child,
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div + div + div {
+  border-top: 2px solid #107e9a;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div:first-child + div {
+  padding-top: 6px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) p {
+  margin: 0 0 16px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div > div > :last-child {
+  margin-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) ul {
+  margin: 0 0 6px;
+  padding-left: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) li {
+  padding-bottom: 10px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) li::marker {
+  color: #ea5731;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) a {
+  text-decoration: underline;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns-wrapper:has(img) {
+  background-image: linear-gradient(90deg, #d1ab49 0, #ea5731 100%);
+  padding: 10px 20px 40px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div > div:first-child p {
+  color: #fff;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div > div:last-child p {
+  color: #d1d3d4;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) p.button-wrapper {
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) a.button {
+  border: 0;
+  position: relative;
+  text-align: left;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) a.button::after {
+  content: "";
+  position: absolute;
+  right: 7px;
+  top: 50%;
+  width: 26px;
+  height: 26px;
+  margin-top: -13px;
+  border-radius: 50%;
+  background-color: #1a5d72;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) a.button::before {
+  content: "";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  margin-top: -5px;
+  border-top: 2px solid #fff;
+  border-right: 2px solid #fff;
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-white-columns > .default-content-wrapper h2 {
+    line-height: 30px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div > div:first-child {
+    flex: 0 0 201px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div > div:first-child p {
+    font-weight: 500;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div > div + div {
+    flex: 1;
+    padding-left: 7px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:not(:has(img)) > div:first-child p {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.1;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div > div:first-child {
+    flex: 0 1 500px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div > div:last-child {
+    flex: 0 0 240px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div > div:first-child p:first-child {
+    margin-top: 20px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div > div:last-child p:first-child {
+    margin-top: 0;
+  }
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-columns .columns:has(img) > div > div:last-child {
+    flex-basis: 275px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white > .default-content-wrapper h3 {
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white:has(.columns) > .default-content-wrapper :is(h2, p) {
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white:has(.cards) {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 67px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards > ul {
+  grid-template-columns: minmax(0, 370px);
+  justify-content: center;
+  gap: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards > ul > li {
+  border: 0;
+  border-radius: 30px;
+  background-color: #f0f5f7;
+  box-shadow: 0 4px 4px rgb(0 0 0 / 25%);
+  padding: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards .cards-card-body {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards h4 {
+  margin: 0 0 16px;
+  color: #374550;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards p {
+  margin: 0;
+  color: #374550;
+  font-weight: 300;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards p + p {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #107e9a;
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white:has(.cards) {
+    padding-bottom: 76px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white:has(.cards)::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: -85%;
+    width: 190%;
+    height: 140px;
+    bottom: -55px;
+    border-radius: 50%;
+    background-color: #fff;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white > .default-content-wrapper h2 {
+    line-height: 1.2;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white > .default-content-wrapper h3 {
+    line-height: 1.17;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white .columns p:first-of-type {
+    line-height: 1.17;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards h4 {
+    line-height: 1.17;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white > div.cards-wrapper {
+    max-width: 1180px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-white .cards > ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 45px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(h2) > p:last-child {
+  background: #fff;
+  margin-top: 24px;
+  margin-bottom: 0;
+  padding: 24px 16px 16px;
+  border-radius: 24px 24px 0 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) {
+  box-sizing: border-box;
+  background: #fff;
+  margin: 0 12px;
+  padding: 0 14px 24px 16px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards > ul {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards > ul > li {
+  border: 0;
+  background: none;
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  column-gap: 10px;
+  align-items: start;
+  position: relative;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards > ul > li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 28px;
+  bottom: -20px;
+  width: 2px;
+  background: #f3b8a6;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards .cards-card-body {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards p {
+  font-size: 20px;
+  line-height: 1.4;
+  text-align: start;
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards p > a {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(.button) {
+  box-sizing: border-box;
+  background: #fff;
+  margin: 0 12px 66px;
+  padding: 24px 16px;
+  border-radius: 0 0 24px 24px;
+  position: relative;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(.button)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -34px;
+  height: 3px;
+  background: #e0a43c;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(.button) > p:first-child {
+  margin-top: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(.button) > p:last-child {
+  margin-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper p > a.button {
+  border-color: transparent;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards > ul {
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards > ul > li {
+  border: 0;
+  background: #107e9a;
+  border-radius: 24px;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards .cards-card-image {
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards img {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 25%);
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards .cards-card-body {
+  margin: 16px 0 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards h2 {
+  color: #fff;
+  margin: 0 0 8px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards p {
+  color: #fff;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards p:last-child {
+  margin-top: auto;
+  margin-bottom: 0;
+  padding-top: 16px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards p > a {
+  color: #fff;
+  font-weight: 700;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:last-child {
+  margin-top: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:last-child p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.29;
+}
+
+body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:last-child p a {
+  background: none;
+  color: #107e9a;
+  padding: 0;
+  border-radius: 0;
+  display: inline;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(h2) > p:last-child {
+    padding: 28px 28px 20px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) {
+    margin: 0 22px;
+    padding: 0 28px 24px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards > ul > li {
+    grid-template-columns: 36px 1fr;
+    column-gap: 16px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) .cards > ul > li:not(:last-child)::before {
+    left: 17px;
+    top: 36px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(.button) {
+    margin: 0 22px 66px;
+    padding: 24px 28px 30px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards > ul > li {
+    padding: 32px 28px;
+  }
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) {
+    margin: 0 auto;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(.button) {
+    margin: 0 auto 66px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards > ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(h2) > p:last-child {
+    padding: 32px 32px 20px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:not(:has(h2)) {
+    padding: 0 32px 24px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .default-content-wrapper:has(.button) {
+    padding: 24px 32px 30px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-lavender-cards > .cards-wrapper:has(h2) .cards > ul > li {
+    padding: 32px 30px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards > ul {
+  grid-template-columns: 1fr;
+  gap: 30px;
+  max-width: 571px;
+  margin: 24px auto 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards > ul > li {
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 30px;
+  background-color: #f0f5f7;
+  padding: 38px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-image {
+  line-height: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards > ul > li img {
+  width: auto;
+  height: 100px;
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-body {
+  margin: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-body h2,
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-body h3 {
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-body p {
+  margin: 0 0 18px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-body p:last-child {
+  margin: auto 0 0;
+  padding-top: 18px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards p > a {
+  position: relative;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards p > a::after {
+  content: "";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards p > a::before {
+  content: "";
+  position: absolute;
+  right: 27px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -4px;
+  border-top: 2px solid #107e9a;
+  border-right: 2px solid #107e9a;
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards:has(.cards) {
+  padding-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards:not(:has(.default-content-wrapper)) {
+  padding-top: 56px;
+  padding-bottom: 72px;
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards > .default-content-wrapper h2 {
+    line-height: 1.2;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards > ul {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+    max-width: none;
+    margin-top: 70px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards > ul > li {
+    min-height: 405px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-body h2,
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards .cards .cards-card-body h3 {
+    margin: 24px 0;
+    line-height: 1.17;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards:not(:has(.default-content-wrapper)) {
+    padding-top: 10px;
+    padding-bottom: 72px;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards > .cards-wrapper {
+    max-width: 965px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion details {
+  border-bottom: 1px solid #ccc;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion summary {
+  padding: 24px 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion summary:hover {
+  background-color: transparent;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion summary::after {
+  width: 10px;
+  height: 10px;
+  margin: 0 28px 0 8px;
+  color: #107e9a;
+  border-width: 2px 2px 0 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion .accordion-title p {
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.21;
+  color: #374550;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion .accordion-title sup {
+  font-size: 20px;
+  line-height: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion .accordion-body {
+  padding: 0 0 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion .accordion-body p {
+  max-width: 700px;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 22px;
+  color: #374550;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray .accordion .accordion-body a {
+  font-size: 16px;
+  font-weight: 800;
+  color: #107e9a;
+  text-decoration: underline;
+  line-height: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray:has(.accordion) {
+  padding-bottom: 92px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray:not(:has(.accordion)) {
+  padding-bottom: 20px;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray:not(:has(.accordion)) {
+    padding-top: 32px;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkslategray:has(.accordion) > .default-content-wrapper h2 {
+    line-height: 1.2;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate > .default-content-wrapper h2 + p {
+  font-size: 20px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards-wrapper ~ .default-content-wrapper p {
+  font-weight: 300;
+  text-align: center;
+  margin: 16px 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards-wrapper {
+  margin: 32px auto 40px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards > ul {
+  grid-template-columns: 1fr;
+  gap: 48px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards > ul > li {
+  border: 0;
+  background-color: #f0f5f7;
+  border-radius: 30px;
+  box-shadow: 0 4px 4px rgb(0 0 0 / 25%);
+  padding: 48px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards .cards-card-body {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards h3 {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards .cards-card-body p {
+  margin: 16px 0 0;
+  font-weight: 300;
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate > .default-content-wrapper h2 {
+    line-height: 1.2;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate > .default-content-wrapper h2 + p {
+    font-size: 24px;
+    line-height: 1.17;
+    margin: 24px 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards h3,
+  body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards h3 strong {
+    line-height: 1.17;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards > ul {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 64px 48px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards-wrapper {
+    max-width: 960px;
+    margin: 38px auto 50px;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-white-cards-chocolate .cards > ul {
+    gap: 64px 120px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small > .default-content-wrapper p strong {
+  font-weight: 900;
+  padding-right: 30px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small > .default-content-wrapper h2 {
+  line-height: 1.22;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) {
+  padding-bottom: 71px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small > .cards-wrapper {
+  padding: 0 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small .cards > ul {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small .cards > ul > li {
+  border: 0;
+  border-bottom: 1px solid #374550;
+  padding-bottom: 20px;
+  background: transparent;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small .cards .cards-card-body {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small .cards h3 {
+  margin: 0 0 8px 40px;
+  max-width: 450px;
+  line-height: 1.2;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small .cards .cards-card-body p {
+  margin: 0 0 20px;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small > .default-content-wrapper h2 {
+    line-height: 1.18;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 64px 20px 56px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) > div {
+    margin: 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) > .default-content-wrapper {
+    flex: 0 0 290px;
+    max-width: none;
+    padding: 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) > .cards-wrapper {
+    flex: 1 1 auto;
+    max-width: 581px;
+    padding: 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small .cards .cards-card-body {
+    margin: 0 0 0 56px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small .cards h3 {
+    margin-left: 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) > .default-content-wrapper h2 {
+    margin-top: 0;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small > .default-content-wrapper h2 {
+    line-height: 1.2;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) {
+    gap: 88px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) > .default-content-wrapper {
+    flex: 0 0 424px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-darkslategray-small:has(.cards) > .cards-wrapper {
+    flex: 0 0 581px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan {
+  padding-top: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards > ul {
+  margin: 0 -23px;
+  gap: 30px;
+  grid-template-columns: 1fr;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards > ul > li {
+  box-sizing: border-box;
+  border: 3px solid #107e9a;
+  border-radius: 30px;
+  background-color: #f0f5f7;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards .cards-card-image {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards .cards-card-image img {
+  display: inline-block;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards .cards-card-body {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards h2 {
+  margin: 0 0 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards p {
+  margin: 0;
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards p > a,
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns p > a {
+  position: relative;
+  border: 0;
+  text-align: start;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards p > a::after,
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns p > a::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards p > a::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  right: 29px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -4px;
+  border-top: 2px solid #107e9a;
+  border-right: 2px solid #107e9a;
+  transform: rotate(45deg);
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns-wrapper {
+  margin-top: 50px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns > div {
+  box-sizing: border-box;
+  margin: 0 -23px;
+  border: 3px solid #107e9a;
+  border-radius: 30px;
+  background-color: #f0f5f7;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns > div > .columns-img-col {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns > div > .columns-img-col img {
+  margin: 0 auto;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns p {
+  margin: 0 0 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns p:nth-of-type(2) {
+  font-weight: 600;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns p:last-of-type {
+  margin: 0;
+  text-align: center;
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns > div {
+    max-width: 768px;
+    min-height: 240px;
+    margin: 0 auto;
+    padding: 30px 30px 30px 140px;
+    position: relative;
+    text-align: start;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns > div > .columns-img-col {
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    margin: 0;
+    flex: none;
+    display: flex;
+    align-items: center;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns > div > .columns-img-col picture {
+    display: block;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .columns p:last-of-type {
+    text-align: start;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards > ul {
+    margin: 0 -33px;
+    gap: 50px;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-cards-darkcyan .cards > ul > li {
+    padding: 30px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards:has(.cards) {
+  padding-top: 58px;
+  padding-bottom: 66px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards > ul {
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards > ul > li {
+  background-color: #fff;
+  border: 3px solid #107e9a;
+  border-radius: 30px;
+  padding: 30px 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards .cards-card-image {
+  margin-bottom: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards > ul > li:nth-child(-n+2) img {
+  width: auto;
+  height: 70px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards .cards-card-body {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards .cards-card-body p {
+  margin: 0 0 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards .cards-card-body p:last-child {
+  margin-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards p > a {
+  text-decoration: underline;
+  font-weight: 700;
+  display: inline-block;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards > .columns-wrapper {
+  padding: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .columns > div > div:not(.columns-img-col) > * {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .columns h2 {
+  margin-top: 0;
+  padding-top: 30px;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards > ul {
+    max-width: 550px;
+    margin: 0 auto;
+  }
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards > ul {
+    max-width: none;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 46px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards > ul > li {
+    padding: 30px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .cards > ul > li:nth-child(-n+2) img {
+    height: 100px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards > .default-content-wrapper:has(h2) p {
+    text-align: center;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards > .default-content-wrapper:last-child:not(:first-child) p {
+    max-width: 880px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards > .columns-wrapper {
+    max-width: 1280px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .columns > div {
+    gap: 70px;
+    justify-content: flex-start;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .columns > div > .columns-img-col {
+    flex: 0 0 432px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .columns > div > div:not(.columns-img-col) {
+    flex: 0 1 638px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .columns > div > div:not(.columns-img-col) > * {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-cards .columns h2 {
+    padding-top: 0;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero > .default-content-wrapper:has(a[href^="tel:"]) {
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 10%);
+  padding: 40px 24px;
+  margin-top: 32px;
+  margin-bottom: 32px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero > .default-content-wrapper:has(.button.secondary) {
+  border: 1px solid #107e9a;
+  border-radius: 30px;
+  padding: 40px 24px;
+  margin-top: 32px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .columns-wrapper:has(.columns-img-col:last-child) .columns > div {
+  background-color: #fff;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 8%);
+  overflow: hidden;
+  gap: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .columns-wrapper:has(.columns-img-col:last-child) .columns > div > div:not(.columns-img-col) {
+  padding: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .columns-wrapper:has(.columns-img-col:last-child) .columns-img-col :is(picture, img) {
+  border-radius: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .columns p > a {
+  border: 0;
+  position: relative;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .columns p > a::after,
+body:has(.qulipta-migrate) main > .section.band-white-hero > .default-content-wrapper a.button.secondary::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-top: 2px solid currentcolor;
+  border-right: 2px solid currentcolor;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero > .default-content-wrapper a.button.secondary {
+  position: relative;
+  padding-right: 44px;
+  border-color: #107e9a;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .hero {
+  padding-top: 88px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .hero h1 {
+  margin-top: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .hero picture {
+  bottom: auto;
+  height: 72px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero .hero picture img {
+  object-position: center top;
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-hero > .default-content-wrapper:has(a[href^="tel:"]) {
+    padding: 48px 64px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero > .default-content-wrapper:has(.button.secondary) {
+    padding: 44px 64px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero > .columns-wrapper:has(.columns-img-col:last-child) {
+    max-width: 1056px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero .columns-wrapper:has(.columns-img-col:last-child) .columns > div > div:not(.columns-img-col) {
+    padding: 32px 30px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero .hero p:has(> a) {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text .hero > div:nth-of-type(2) {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text .hero h1 {
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  position: relative;
+  margin-top: -20px;
+  padding-top: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper::before {
+  content: "";
+  grid-row: 1 / 6;
+  grid-column: 1 / -1;
+  margin: -32px -16px 0;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 8%);
+  z-index: -1;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper > * {
+  grid-column: 1 / -1;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper > :is(h2, p:nth-of-type(-n+4)) {
+  background-color: #fff;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper h2 {
+  grid-row: 1;
+  margin: 0 0 16px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(1) {
+  grid-row: 2;
+  margin: 0 0 8px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(2) {
+  grid-row: 3;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(3) {
+  grid-row: 4;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(4) {
+  grid-row: 5;
+  padding-bottom: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(5) {
+  grid-row: 6;
+  margin-top: 32px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p > a::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 0 4px 12px;
+  border-right: 2px solid currentcolor;
+  border-bottom: 2px solid currentcolor;
+  transform: rotate(45deg);
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text .hero h1 {
+    line-height: 1.22;
+  }
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text .hero h1 {
+    line-height: 1.1;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: -40px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper::before {
+    grid-row: 1 / 4;
+    margin: -42px -56px 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper h2 {
+    line-height: 1.25;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(n+2):nth-of-type(-n+4) {
+    grid-row: 3;
+    margin: 8px 0 40px;
+    padding: 8px 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(2) {
+    grid-column: 1;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(3) {
+    grid-column: 2;
+    border-left: 1px solid #d5dde1;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(4) {
+    grid-column: 3;
+    border-left: 1px solid #d5dde1;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-text > .default-content-wrapper p:nth-of-type(5) {
+    grid-row: 4;
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 40px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion .accordion-title p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion details {
+  border-bottom: 1px solid #ccc;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion summary:hover {
+  background-color: transparent;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion summary::after {
+  width: 9px;
+  height: 9px;
+  border-width: 3px 3px 0 0;
+  color: #3b4652;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion details:last-of-type::details-content {
+  content-visibility: visible;
+  display: block;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion details:last-of-type > summary::after {
+  transform: rotate(-45deg);
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion .accordion-body {
+  padding: 0 8px 4px 16px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion .accordion-body p {
+  margin: 0 0 16px;
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan .accordion .accordion-title p {
+    font-size: 24px;
+    line-height: 1.21;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan {
+    display: grid;
+    grid-template-columns: minmax(0, 390px) minmax(0, 578px);
+    justify-content: center;
+    align-items: start;
+    column-gap: 82px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan > div {
+    max-width: none;
+    margin: 0;
+    width: auto;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan > .default-content-wrapper h2 {
+    margin-top: 0;
+    line-height: 1.2;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan > .default-content-wrapper p,
+  body:has(.qulipta-migrate) main > .section.band-white-accordion-darkcyan > .default-content-wrapper p > strong {
+    line-height: 1.17;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards > ul {
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 0 -24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards > ul > li {
+  border: 0;
+  background-color: #f0f5f7;
+  border-radius: 24px;
+  padding: 17px 24px 24px;
+  box-sizing: border-box;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards .cards-card-body {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards .cards-card-body:has(> h2) {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards .cards-card-body > h2 {
+  margin: 0 0 12px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards .cards-card-body > p {
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards .cards-card-body > p:has(> a) {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards p > a {
+  position: relative;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards p > a::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards p > a::before {
+  content: "";
+  position: absolute;
+  right: 29px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -4px;
+  border-top: 2px solid #107e9a;
+  border-right: 2px solid #107e9a;
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray {
+    padding-top: 64px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards > ul {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin: 0 -32px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards > ul > li {
+    padding: 172px 32px 32px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards .cards-card-body:has(> h2) {
+    min-height: 243px;
+  }
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-darkslategray-cards-darkslategray .cards > ul {
+    gap: 80px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-tomato .columns > div {
+  display: grid;
+  grid-template-columns: 1fr 100px;
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  gap: 0 20px;
+  padding: 0 30px;
+  align-items: start;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-tomato .columns > div > div {
+  min-width: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-tomato .columns p {
+  margin: 8px 0;
+  overflow-wrap: normal;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-white-columns-tomato .columns > div {
+    grid-template-columns: 150fr 128fr 184fr 156fr 94fr;
+    grid-template-rows: auto;
+    grid-auto-flow: row;
+    gap: 0;
+    max-width: 712px;
+    margin: 0 auto;
+    padding: 24px 0 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns-tomato .columns > div > div {
+    padding-right: 24px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns-tomato .columns > div > div:last-child {
+    padding-right: 0;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns > .columns-wrapper {
+  max-width: 350px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns h2 {
+  margin-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns h4 {
+  margin-top: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns > .default-content-wrapper p {
+  display: flex;
+  justify-content: center;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns > .default-content-wrapper p > a {
+  position: relative;
+  border: 1px solid #107e9a;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns > .default-content-wrapper p > a::after {
+  content: "";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  margin-top: -11px;
+  border-radius: 50%;
+  background-color: #1d5f78;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns > .default-content-wrapper p > a::before {
+  content: "";
+  position: absolute;
+  right: 23px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -4px;
+  border-top: 2px solid #fff;
+  border-right: 2px solid #fff;
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns:not(:has(.columns)) {
+  padding-top: 50px;
+  padding-bottom: 30px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns:has(.columns) {
+  padding-bottom: 342px;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns > .columns-wrapper {
+    max-width: 710px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns > div {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns > div > div {
+    flex: 1;
+    order: unset;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns > div > .columns-img-col {
+    flex: 0 0 auto;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns:not(:has(.columns)) {
+    padding-bottom: 50px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns:has(.columns) {
+    padding-bottom: 64px;
+  }
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns > .columns-wrapper {
+    max-width: 994px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns > div {
+    gap: 46px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns h2 {
+    line-height: 1.2;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns .columns h4 {
+    line-height: 1.17;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-whitesmoke-columns:has(.columns) {
+    padding-top: 42px;
+    padding-bottom: 70px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns > div > div:not(.columns-img-col) img {
+  width: 179px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns > div > div {
+  order: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns > div > .columns-img-col {
+  order: 1;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns p > a {
+  position: relative;
+  max-width: 274px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns p > a::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns p > a::before {
+  content: "";
+  position: absolute;
+  right: 29px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -4px;
+  border-top: 2px solid #107e9a;
+  border-right: 2px solid #107e9a;
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan > .default-content-wrapper p :is(a, strong, b, u) {
+  color: #107e9a;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns > div {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 64px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns > div > div {
+    flex: 0 0 auto;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns > div > div:not(.columns-img-col) {
+    width: 303px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns p {
+    line-height: 1.2;
+  }
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns > div > div:not(.columns-img-col) {
+    width: 309px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-columns-darkcyan .columns p {
+    line-height: 1.17;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero > div:nth-of-type(2) > div {
+  max-width: 1048px;
+  margin: 0 auto;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero h1 {
+  margin-left: 0;
+  margin-right: 0;
+  text-transform: uppercase;
+  text-shadow: 0 2px 8px rgb(0 0 0 / 40%);
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero p:first-of-type {
+  max-width: 435px;
+  margin: 0 0 17px;
+  text-shadow: 0 2px 8px rgb(0 0 0 / 40%);
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero p:last-of-type {
+  width: fit-content;
+  max-width: 235px;
+  box-sizing: border-box;
+  padding: 10px 20px;
+  border-radius: 62px;
+  background-color: rgb(255 255 255 / 80%);
+  color: #374550;
+  line-height: 18px;
+  margin: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero {
+  padding: 40px 16px 101px;
+  min-height: 0;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero {
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-bottom: 97px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero h1 {
+    line-height: 1.19;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero p:first-of-type {
+    line-height: 1.19;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero p:last-of-type {
+    max-width: 330px;
+  }
+}
+
+@media (width >= 1200px) {
+  body:has(.qulipta-migrate) main > .section.band-white-hero-white .hero {
+    padding-bottom: 109px;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-white-medium > .default-content-wrapper p.button-wrapper {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-white-medium > .default-content-wrapper p > a {
+  position: relative;
+  border: 0;
+  line-height: normal;
+  padding-right: 44px;
+  text-align: left;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-text-white-medium > .default-content-wrapper p > a::after {
+  content: "";
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentcolor;
+  border-bottom: 2px solid currentcolor;
+  transform: translateY(-50%) rotate(-45deg);
+}
+
+@media (width >= 900px) {
+  body:has(.qulipta-migrate) main > .section.band-white-text-white-medium {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-white-medium > .default-content-wrapper {
+    box-sizing: border-box;
+    width: calc(100% - 80px);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 34px 0 28px;
+    background-color: #107e9a;
+    border-radius: 24px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-text-white-medium > .default-content-wrapper p {
+    max-width: 509px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero {
+  min-height: 0;
+  padding: 63px 24px 60px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero > div {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero h1 {
+  max-width: none;
+  margin-top: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero p:last-child {
+  margin-bottom: 0;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero picture {
+  inset: auto 0 0;
+  height: 40px;
+}
+
+body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero img {
+  object-position: center top;
+}
+
+@media (width >= 600px) {
+  body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero {
+    padding: 0 32px 109px;
+  }
+
+  body:has(.qulipta-migrate) main > .section.band-white-hero-darkslategray .hero picture {
+    height: 60px;
+  }
+}
