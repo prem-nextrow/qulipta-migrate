@@ -316,6 +316,22 @@
           {
             "name": "Band whitesmoke text darkslategray",
             "value": "band-whitesmoke-text-darkslategray"
+          },
+          {
+            "name": "Band white cards darkslategray",
+            "value": "band-white-cards-darkslategray"
+          },
+          {
+            "name": "Band white cards darkslategray large",
+            "value": "band-white-cards-darkslategray-large"
+          },
+          {
+            "name": "Band white text white medium a",
+            "value": "band-white-text-white-medium-a"
+          },
+          {
+            "name": "Band whitesmoke hero",
+            "value": "band-whitesmoke-hero"
           }
         ]
       }
