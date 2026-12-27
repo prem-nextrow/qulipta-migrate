@@ -83,36 +83,136 @@
               "value": "qulipta-migrate"
             },
             {
-              "name": "Band teal",
-              "value": "band-teal"
+              "name": "Band darkcyan text",
+              "value": "band-darkcyan-text"
             },
             {
-              "name": "Fine print",
-              "value": "fine-print"
+              "name": "Band darkslategray cards",
+              "value": "band-darkslategray-cards"
             },
             {
-              "name": "Flush top",
-              "value": "flush-top"
+              "name": "Band darkslategray cards darkslategray",
+              "value": "band-darkslategray-cards-darkslategray"
             },
             {
-              "name": "Heading ember",
-              "value": "heading-ember"
+              "name": "Band lavender cards",
+              "value": "band-lavender-cards"
             },
             {
-              "name": "Roomy",
-              "value": "roomy"
+              "name": "Band white accordion",
+              "value": "band-white-accordion"
             },
             {
-              "name": "Tall bottom",
-              "value": "tall-bottom"
+              "name": "Band white accordion darkcyan",
+              "value": "band-white-accordion-darkcyan"
             },
             {
-              "name": "Text lead",
-              "value": "text-lead"
+              "name": "Band white accordion darkslategray",
+              "value": "band-white-accordion-darkslategray"
             },
             {
-              "name": "Tight",
-              "value": "tight"
+              "name": "Band white cards",
+              "value": "band-white-cards"
+            },
+            {
+              "name": "Band white cards chocolate",
+              "value": "band-white-cards-chocolate"
+            },
+            {
+              "name": "Band white cards darkcyan",
+              "value": "band-white-cards-darkcyan"
+            },
+            {
+              "name": "Band white cards white",
+              "value": "band-white-cards-white"
+            },
+            {
+              "name": "Band white columns",
+              "value": "band-white-columns"
+            },
+            {
+              "name": "Band white columns darkcyan",
+              "value": "band-white-columns-darkcyan"
+            },
+            {
+              "name": "Band white columns tomato",
+              "value": "band-white-columns-tomato"
+            },
+            {
+              "name": "Band white hero",
+              "value": "band-white-hero"
+            },
+            {
+              "name": "Band white hero darkslategray",
+              "value": "band-white-hero-darkslategray"
+            },
+            {
+              "name": "Band white hero white",
+              "value": "band-white-hero-white"
+            },
+            {
+              "name": "Band white text",
+              "value": "band-white-text"
+            },
+            {
+              "name": "Band white text darkcyan",
+              "value": "band-white-text-darkcyan"
+            },
+            {
+              "name": "Band white text darkslategray",
+              "value": "band-white-text-darkslategray"
+            },
+            {
+              "name": "Band white text darkslategray large",
+              "value": "band-white-text-darkslategray-large"
+            },
+            {
+              "name": "Band white text darkslategray small",
+              "value": "band-white-text-darkslategray-small"
+            },
+            {
+              "name": "Band white text darkslategray small a",
+              "value": "band-white-text-darkslategray-small-a"
+            },
+            {
+              "name": "Band white text plain",
+              "value": "band-white-text-plain"
+            },
+            {
+              "name": "Band white text white",
+              "value": "band-white-text-white"
+            },
+            {
+              "name": "Band white text white medium",
+              "value": "band-white-text-white-medium"
+            },
+            {
+              "name": "Band whitesmoke cards",
+              "value": "band-whitesmoke-cards"
+            },
+            {
+              "name": "Band whitesmoke columns",
+              "value": "band-whitesmoke-columns"
+            },
+            {
+              "name": "Band whitesmoke text",
+              "value": "band-whitesmoke-text"
+            },
+            {
+              "name": "Band whitesmoke text chocolate",
+              "value": "band-whitesmoke-text-chocolate"
+            },
+            {
+              "name": "Band whitesmoke text chocolate large",
+              "value": "band-whitesmoke-text-chocolate-large"
+            },
+            {
+              "name": "Band whitesmoke text darkcyan",
+              "value": "band-whitesmoke-text-darkcyan"
+            },
+            {
+              "name": "Band whitesmoke text darkslategray",
+              "value": "band-whitesmoke-text-darkslategray"
             }
           ]
         }
