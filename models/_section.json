@@ -245,6 +245,26 @@
             {
               "name": "Band whitesmoke hero tomato",
               "value": "band-whitesmoke-hero-tomato"
+            },
+            {
+              "name": "Band white columns darkslategray",
+              "value": "band-white-columns-darkslategray"
+            },
+            {
+              "name": "Band white hero darkslategray large",
+              "value": "band-white-hero-darkslategray-large"
+            },
+            {
+              "name": "Band white hero tomato",
+              "value": "band-white-hero-tomato"
+            },
+            {
+              "name": "Band white text darkslategray small b",
+              "value": "band-white-text-darkslategray-small-b"
+            },
+            {
+              "name": "Band white text white medium b",
+              "value": "band-white-text-white-medium-b"
             }
           ]
         }
