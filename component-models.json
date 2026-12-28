@@ -368,6 +368,10 @@
           {
             "name": "Band white text white medium b",
             "value": "band-white-text-white-medium-b"
+          },
+          {
+            "name": "Footer lines",
+            "value": "footer-lines"
           }
         ]
       }
