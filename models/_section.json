@@ -229,6 +229,22 @@
             {
               "name": "Band whitesmoke hero",
               "value": "band-whitesmoke-hero"
+            },
+            {
+              "name": "Band white cards darkslategray large a",
+              "value": "band-white-cards-darkslategray-large-a"
+            },
+            {
+              "name": "Band white text white small",
+              "value": "band-white-text-white-small"
+            },
+            {
+              "name": "Band whitesmoke hero chocolate",
+              "value": "band-whitesmoke-hero-chocolate"
+            },
+            {
+              "name": "Band whitesmoke hero tomato",
+              "value": "band-whitesmoke-hero-tomato"
             }
           ]
         }
