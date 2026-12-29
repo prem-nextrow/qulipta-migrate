@@ -372,6 +372,14 @@
           {
             "name": "Footer lines",
             "value": "footer-lines"
+          },
+          {
+            "name": "Band white form",
+            "value": "band-white-form"
+          },
+          {
+            "name": "Band white text chocolate",
+            "value": "band-white-text-chocolate"
           }
         ]
       }
